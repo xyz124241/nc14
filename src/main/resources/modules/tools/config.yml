@@ -1,0 +1,24 @@
+# Tools: eigene Befehle fuer Werkbaenke, /trim, /enchant, /ec (Rang-Reihen), /tpa, /tpahere, /smelt
+# Neuen Befehl hinzufuegen: hier eintragen ODER im Spiel: /ntools add <befehl> <typ>
+# Typen: ANVIL CRAFT SMITHING GRINDSTONE ENCHANTING LOOM CARTOGRAPHY STONECUTTER
+# Rechte: neptun.cmd.<befehl> (z.B. neptun.cmd.anvil) - standardmaessig nur OP, per LuckPerms an Raenge geben.
+stations:
+  anvil: ANVIL
+  craft: CRAFT
+  workbench: CRAFT
+  smithing: SMITHING
+  grindstone: GRINDSTONE
+  enchanter: ENCHANTING
+  loom: LOOM
+  cartography: CARTOGRAPHY
+  stonecutter: STONECUTTER
+
+enchant:
+  max-level: 10        # hoechstes Level im /enchant-Menue (Vanilla-Grenzen werden ignoriert)
+
+tpa:
+  expire-seconds: 60
+
+# Enderchest-Reihen kommen aus den Rang-Perks (/nperks -> enderchest-rows)
+enderchest:
+  override-block: true   # Rechtsklick auf Enderchest-Block oeffnet die Rang-Enderchest

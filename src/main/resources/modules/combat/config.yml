@@ -1,0 +1,20 @@
+# NeptunCombat - everything can be changed in the menu: /ncombat
+enabled: true
+duration: 15            # seconds a player stays in combat after a hit
+worlds: []              # empty = all worlds (also switchable per world in /nworld)
+kill-on-quit: true      # leaving in combat = death
+block:
+  commands: true        # ALL commands are blocked in combat
+  allowed-commands: []  # ...except these (without /), e.g. [help]
+  msg: true             # /msg /tell /w /r /m ... (also when "commands" is off)
+  elytra: true
+  ender-pearl: true
+  wind-charge: true
+  end-crystal: true     # placing end crystals
+  chorus-fruit: true
+  trident: true         # riptide
+  teleport: true        # teleport commands and plugin teleports
+  fly: true             # flying is switched off
+push:
+  enabled: true         # combat zones push players in combat out (no blocks, no hitbox)
+  strength: 0.9

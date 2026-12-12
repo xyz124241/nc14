@@ -1,0 +1,4 @@
+# NeptunStaff
+# Ranks shown in the /nrank menus (LuckPerms group names). Empty = all groups.
+# Easier: /nrank -> "Shown ranks" and click the ranks you want.
+ranks: []

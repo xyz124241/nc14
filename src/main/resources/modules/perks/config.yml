@@ -1,0 +1,42 @@
+# Rang-Perks: pro Rang (LuckPerms-Gruppe) mehr Funktionen. Es gilt der HOECHSTE Wert aller Raenge, die der Spieler hat.
+# Menue: /nperks   |   per Befehl: /nperks set <perk> <rang|default> <wert>   |   /nperks add <perk>
+rank-order:
+  - neptun
+  - lunar
+  - astro
+  - astat
+  - titan
+  - platin
+  - member
+perks:
+  enderchest-rows:
+    default: 3
+    titan: 4
+    astat: 4
+    astro: 4
+    lunar: 5
+    neptun: 6
+  homes:
+    default: 3
+    platin: 5
+    titan: 8
+    astat: 12
+    astro: 15
+    lunar: 20
+    neptun: 30
+  clan-slots:
+    default: 5
+    platin: 7
+    titan: 10
+    astat: 15
+    astro: 20
+    lunar: 25
+    neptun: 30
+  ah-slots:
+    default: 3
+    platin: 5
+    titan: 7
+    astat: 10
+    astro: 15
+    lunar: 20
+    neptun: 25

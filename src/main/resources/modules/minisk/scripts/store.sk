@@ -1,0 +1,3 @@
+command /store:
+    trigger:
+        send formatted "<bold><gradient:#020024:#00BFFF>✦ NEPTUN SMP ✦</gradient></bold> <dark_gray>» <white>Click here to open the <click:open_url:https://neptunsmp-shop.netlify.app><bold><gradient:#020024:#00BFFF>STORE</gradient></bold></click>" to player
